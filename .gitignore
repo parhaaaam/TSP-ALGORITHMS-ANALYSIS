@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Project specific
+results/plots/*.png
+results/instances/*.pkl
+results/*.csv
+results/*.png
+!results/plots/.gitkeep
+!results/instances/.gitkeep
+
+# Build files
+docs/fa/build/
+*.aux
+*.log
+*.out
+
+# PDFs (optional - uncomment if you don't want to track PDFs)
+# docs/fa/pdfs/*.pdf
+
